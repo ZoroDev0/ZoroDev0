@@ -59,7 +59,7 @@
 
 <p align="center">
   <a href="https://github.com/zorodev-studio"><img src="assets/door-studio.svg" width="32%" alt="Zorodev studio: products and client work"></a>
-  <a href="https://github.com/ZoroDev0/university-chronicles"><img src="assets/door-chronicles.svg" width="32%" alt="University Chronicles: 32 college projects, notes and reports"></a>
+  <a href="https://github.com/ZoroDev0/university-chronicles"><img src="assets/door-chronicles.svg" width="32%" alt="University Chronicles: 33 college projects, notes and reports"></a>
   <a href="https://zorodev.in"><img src="assets/door-site.svg" width="32%" alt="zorodev.in: portfolio, blog and contact"></a>
 </p>
 
