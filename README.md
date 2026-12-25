@@ -37,8 +37,8 @@
   <a href="https://github.com/ZoroDev0/university-chronicles/tree/main/projects/LawLoop"><img src="assets/work-lawloop.svg" width="49%" alt="LawLoop: contract answers with the exact page they came from"></a>
 </p>
 <p align="center">
-  <a href="https://github.com/ZoroDev0/university-chronicles/tree/main/projects/ocean-x"><img src="assets/work-ocean-x.svg" width="49%" alt="Ocean-X: 3D ocean intelligence and cyclone decision support"></a>
-  <a href="https://github.com/ZoroDev0/university-chronicles/tree/main/projects/krishios"><img src="assets/work-krishios.svg" width="49%" alt="KrishiOS: offline crop disease detection on the phone"></a>
+  <a href="https://github.com/ZoroDev0/university-chronicles/tree/main/hackathons/ocean-x"><img src="assets/work-ocean-x.svg" width="49%" alt="Ocean-X: 3D ocean intelligence and cyclone decision support"></a>
+  <a href="https://github.com/ZoroDev0/university-chronicles/tree/main/hackathons/krishios"><img src="assets/work-krishios.svg" width="49%" alt="KrishiOS: offline crop disease detection on the phone"></a>
 </p>
 
 <img src="assets/c-more.svg" height="72" alt="Chapter 05: More builds">
