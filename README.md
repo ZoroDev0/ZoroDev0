@@ -1,78 +1,45 @@
-<h1 align="center">Hi there, I'm Sasanka Sekhar Kundu! 👋</h1>
-
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00E6FF&center=true&vCenter=true&width=650&lines=Computer+Science+Student;Full+Stack+Developer;Anime+Enthusiast+%F0%9F%8E%A9;Hackathon+Finalist+%F0%9F%A5%87;Open+Source+Contributor;Passionate+about+Technology+%F0%9F%92%BB" />
+  <img src="assets/hero.svg" width="100%" alt="Hi, I am Zoro (Sasanka Sekhar Kundu). I build full-stack products and websites, and I run Zorodev.">
 </p>
 
----
-
-## 🚀 About Me  
-
-- 🎓 **B.Tech in Computer Science & Engineering**  
-- 💻 **Tech Stack:** Java, Python, HTML, CSS, JavaScript  
-- ⚛️ **Frontend:** React.js, Tailwind CSS  
-- 🛠️ **Backend:** Node.js, Express.js  
-- 📊 **Databases:** MySQL, MongoDB  
-- 🎮 **Anime & Gaming Lover** in my free time  
-
----
-
-## 🏆 Achievements & Competitions
-
-- 🥇 **5th Place (State)** — **NASA Hackathon 2024**  
-  *(Ranked among 800+ teams Statewise)*
-
-- 🥉 **3rd Place** — **International Symposium 2024**
-
-- 🏅 **5th Place** — **Smart India Hackathon (SIH) Internal Round 2025**
-
-These experiences strengthened my skills in **problem framing, system design, collaboration, and execution under constraints**.
-
----
-
-## 🔥 Tech Stack  
+<img src="assets/h-hackathons.svg" height="70" alt="Hackathons">
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,html,css,js,react,nodejs,mysql,mongodb,git,github,vscode,tailwind" />
+  <img src="assets/hackathons.svg" width="100%" alt="5th NASA Hackathon 2024 (state round, 800+ teams), 3rd International Symposium 2024, 5th Smart India Hackathon 2025 (internal round)">
 </p>
 
----
-
-## 📫 Contact Me  
+<img src="assets/h-best.svg" height="70" alt="Best work">
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/sasankawrites/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/Sasanka14">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.instagram.com/sashank.codes_">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-  <a href="https://sasankawrites.in/">
-    <img src="https://img.shields.io/badge/Portfolio-6A0DAD?style=for-the-badge&logo=netlify&logoColor=white" />
-  </a>
+  <a href="https://github.com/zorodev-studio/finexy"><img src="assets/work-finexy.svg" width="32%" alt="Finexy: a calm, watch-only monitor for a trading account"></a>
+  <a href="https://github.com/zorodev-studio/code-002"><img src="assets/work-code-002.svg" width="32%" alt="Code-002: a private, local-first operating system for your life"></a>
+  <a href="https://github.com/zorodev-studio/yoruichi"><img src="assets/work-yoruichi.svg" width="32%" alt="Yoruichi: attendance, leave and tasks for small teams"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/ZoroDev0/university-chronicles/tree/main/projects/LawLoop"><img src="assets/work-lawloop.svg" width="32%" alt="LawLoop: contract answers with the exact page they came from"></a>
+  <a href="https://github.com/ZoroDev0/university-chronicles/tree/main/projects/ocean-x"><img src="assets/work-ocean-x.svg" width="32%" alt="Ocean-X: 3D ocean intelligence and cyclone decision support"></a>
+  <a href="https://github.com/ZoroDev0/university-chronicles/tree/main/projects/krishios"><img src="assets/work-krishios.svg" width="32%" alt="KrishiOS: offline crop disease detection on the phone"></a>
 </p>
 
----
-
-## 🔥 Animated Contact Banner  
+<img src="assets/h-work.svg" height="70" alt="Where my work lives">
 
 <p align="center">
-  <img src="https://media.giphy.com/media/jpVnC65DmYeyRL4LHS/giphy.gif" width="400" height="200" />
+  <a href="https://github.com/zorodev-studio"><img src="assets/door-studio.svg" width="32%" alt="Zorodev studio: products and client work"></a>
+  <a href="https://github.com/ZoroDev0/university-chronicles"><img src="assets/door-chronicles.svg" width="32%" alt="University Chronicles: 32 college projects, notes and reports"></a>
+  <a href="https://zorodev.in"><img src="assets/door-site.svg" width="32%" alt="zorodev.in: portfolio, blog and contact"></a>
 </p>
 
----
+<img src="assets/h-toolbox.svg" height="70" alt="Toolbox">
 
-## 🚀 Fun Facts  
+<p align="center">
+  <img src="assets/toolbox.svg" width="100%" alt="TypeScript, Python, Java, C++, React, Next.js, Angular, Flutter, Node.js, FastAPI, Spring Boot, PostgreSQL, MongoDB, Docker">
+</p>
 
-- ⚡ I stay up late coding like a true **night owl** 🦉  
-- 🎶 **Anime OPs & Lofi music** fuel my productivity 🎵  
-- 🚀 I dream of working at **FANG companies** and making an impact in tech!  
+<img src="assets/h-hello.svg" height="70" alt="Say hello">
 
----
-
-🔥 **Let's build something amazing together!** 🚀💙  
-
----
+<p align="center">
+  <a href="mailto:zorodev.exe@gmail.com"><img src="assets/btn-email.svg" height="50" alt="zorodev.exe@gmail.com"></a>
+  <a href="https://zorodev.in"><img src="assets/btn-site.svg" height="50" alt="zorodev.in"></a>
+  <a href="https://www.linkedin.com/in/zorodev"><img src="assets/btn-linkedin.svg" height="50" alt="LinkedIn"></a>
+  <a href="https://www.instagram.com/zorodev.exe"><img src="assets/btn-instagram.svg" height="50" alt="Instagram"></a>
+</p>
