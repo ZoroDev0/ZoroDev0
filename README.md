@@ -11,17 +11,20 @@
 <img src="assets/c-wins.svg" height="72" alt="Chapter 02: Hackathon wins">
 
 <p align="center">
-  <img src="assets/wins.svg" width="100%" alt="6th place, Smart India Hackathon 2026, internal round, selected for SIH, team GirlyPops; 5th place, Smart India Hackathon 2025, internal round, top 10 of 50, team Rudra-X; 3rd place, International Symposium 2025, Sandip University, team AgriNext; 5th place, NASA Space Apps Challenge 2024, state round out of 800+ teams, team Orion-X">
+  <a href="proof/sih-2026-internal-result-1.jpg"><img src="assets/win-1.svg" width="49%" alt="6th place, Smart India Hackathon 2026, internal round, selected for SIH, team GirlyPops. Open the proof."></a>
+  <a href="proof/sih-2025-internal-result-1.jpg"><img src="assets/win-2.svg" width="49%" alt="5th place, Smart India Hackathon 2025, internal round, top 10 of 50, team Rudra-X. Open the proof."></a>
 </p>
-
-<p align="center"><sub>Proof: <a href="proof/sih-2026-internal-result-1.jpg">SIH 2026 internal result</a> · <a href="proof/sih-2025-internal-result-1.jpg">SIH 2025 internal result</a> · <a href="proof/symposium-2025-third-place.jpg">Symposium 2025 trophy</a> · <a href="proof/nasa-space-apps-2024.jpg">NASA Space Apps 2024 certificate</a></sub></p>
+<p align="center">
+  <a href="proof/symposium-2025-third-place.jpg"><img src="assets/win-3.svg" width="49%" alt="3rd place, International Symposium 2025, Sandip University, team AgriNext. Open the proof."></a>
+  <a href="proof/nasa-space-apps-2024.jpg"><img src="assets/win-4.svg" width="49%" alt="5th place, NASA Space Apps Challenge 2024, state round out of 800+ teams, team Orion-X. Open the proof."></a>
+</p>
 
 <img src="assets/c-exp.svg" height="72" alt="Chapter 03: Experience">
 
 <p align="center">
-  <img src="assets/experience.svg" width="100%" alt="Forward Deployed Engineer intern, Junghare Tech (remote, 2026): work with real clients, hear what is going wrong and fix it on the call. Web developer intern, BYT Solution: built the company website. Web development intern, My Job Grow with Techfest, IIT Bombay (2025): two months of on-job training and live projects.">
+  <a href="proof/junghare-tech-offer-1.jpg"><img src="assets/exp-1.svg" width="100%" alt="Forward Deployed Engineer intern, Junghare Tech, remote, 2026: work with real clients, hear what is going wrong and fix it on the call. Open the offer letter."></a>
+  <a href="proof/my-job-grow-web-dev-internship.jpg"><img src="assets/exp-2.svg" width="100%" alt="Web development intern, My Job Grow with Techfest, IIT Bombay, 2025: two months of on-job training and live projects. Open the certificate."></a>
 </p>
-<p align="center"><sub>Proof: <a href="proof/junghare-tech-offer-1.jpg">Junghare Tech offer letter</a> · <a href="proof/my-job-grow-web-dev-internship.jpg">My Job Grow × Techfest IIT Bombay certificate</a></sub></p>
 
 <img src="assets/c-work.svg" height="72" alt="Chapter 04: Featured work">
 
@@ -38,13 +41,12 @@
   <a href="https://github.com/ZoroDev0/university-chronicles/tree/main/projects/krishios"><img src="assets/work-krishios.svg" width="49%" alt="KrishiOS: offline crop disease detection on the phone"></a>
 </p>
 
-<img src="assets/c-clients.svg" height="72" alt="Chapter 05: Built for others">
+<img src="assets/c-more.svg" height="72" alt="Chapter 05: More builds">
 
 <p align="center">
-  <a href="https://github.com/zorodev-studio/pnid-concept"><img src="assets/client-pnid-concept.svg" width="24%" alt="PNID.IO (client): website with WebGL and motion"></a>
-  <a href="https://github.com/zorodev-studio/byt-solution"><img src="assets/client-byt-solution.svg" width="24%" alt="BYT Solution (internship): company website"></a>
-  <a href="https://github.com/ZoroDev0/hackathon-club"><img src="assets/client-hackathon-club.svg" width="24%" alt="Hackathon Club (club): the legacy of builders"></a>
-  <a href="https://github.com/ZoroDev0/itm-sport-arena"><img src="assets/client-itm-sport-arena.svg" width="24%" alt="AEGIS ATHENA (club): esports tournament platform"></a>
+  <a href="https://github.com/zorodev-studio/pnid-concept"><img src="assets/client-pnid-concept.svg" width="32%" alt="PNID.IO (concept): website concept with WebGL and motion"></a>
+  <a href="https://github.com/ZoroDev0/hackathon-club"><img src="assets/client-hackathon-club.svg" width="32%" alt="Hackathon Club (club): the legacy of builders"></a>
+  <a href="https://github.com/ZoroDev0/itm-sport-arena"><img src="assets/client-itm-sport-arena.svg" width="32%" alt="AEGIS ATHENA (club): esports tournament platform"></a>
 </p>
 
 <img src="assets/c-arsenal.svg" height="72" alt="Chapter 06: Arsenal">
