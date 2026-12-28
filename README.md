@@ -5,7 +5,7 @@
 <img src="assets/c-about.svg" height="72" alt="Chapter 01: About me">
 
 <p align="center">
-  <img src="assets/about.svg" width="100%" alt="Half engineer, half doodler, always curious. I'm Zoro, a computer science student and full-stack developer from Mumbai, and the founder of Zorodev. I like practical, well-structured apps that solve real problems. I work mostly in JavaScript, TypeScript, React and Next.js, with Python, Java and AI/ML on the side, and I keep sharpening data structures and system thinking. Off the clock: gaming, anime, and planning the next project. B.Tech CSE, ITM Skills University, 2025 to 2029.">
+  <img src="assets/about.svg" width="100%" alt="Half engineer, half doodler, always curious. I'm Zoro, a computer science student and full-stack developer from Mumbai, and the founder of Zorodev. I like practical, well-structured apps that solve real problems. I work mostly in JavaScript, TypeScript, React and Next.js, with Python, Java and AI/ML on the side, and I keep sharpening data structures and system thinking. Off the clock: gaming, anime, and planning the next project. B.Tech CSE, ITM Skills University, 2025 to 2029; before that, Higher Secondary (Science) at St. Xavier's School, Malda.">
 </p>
 
 <img src="assets/c-wins.svg" height="72" alt="Chapter 02: Hackathon wins">
